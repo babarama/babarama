@@ -1,17 +1,16 @@
-# 👋 Hi, I’m Basha Kasim Abdurhaman
+# 👋 Hi, I’m Basha Kesim Abdurhaman
 
-**Lecturer & Researcher in Information Technology** at **Arba Minch University (AMiT)** | **E-Learning Coordinator (CDEP)** | **CEO & Co-Founder** at [Bayra DigiX Hub Technology Company](https://bayradigix.com/)
+**Lecturer & Researcher in Information Technology** at **Arba Minch University (AMiT)** | **E-Learning Coordinator (CDEP)** | **Chair, AMiT Curriculum Evaluation Committee**
 
-I bridge academic research, digital education systems, and full-stack software engineering—focusing on cybersecurity, institutional platforms, and scalable web applications.
+I bridge academic research, digital education systems, and full-stack software engineering—focusing on networking, cybersecurity, institutional platforms, and scalable web applications.
 
 ---
 
 ### 🚀 About Me
-- 🏛️ **Academic & Leadership Roles:** Lecturer & Researcher in the Faculty of Computing and Software Engineering at Arba Minch Institute of Technology (AMiT), Arba Minch University (since 2018), and E-Learning Coordinator for the Continuing and Distance Education Program (CDEP).
-- 💼 **Industry:** CEO & Co-Founder of **Bayra DigiX Hub Technology Company**, building custom web solutions and digital transformation tools.
+- 🏛️ **Academic & Leadership Roles:** Lecturer & Researcher in the Faculty of Computing and Software Engineering at Arba Minch Institute of Technology (AMiT), Arba Minch University (since 2018), E-Learning Coordinator for the Continuing and Distance Education Program (CDEP), and Chair of the AMiT Curriculum Evaluation Committee.
 - 🎓 **Education:** MSc & BSc in Information Technology from Arba Minch University.
-- 👀 **Interests:** Full-Stack Web Development, Cybersecurity, Digital Identity Frameworks, E-Learning Infrastructure (Moodle & SIS integration), and Knowledge Management Systems.
-- 🌱 **Currently Working On:** Institutional academic & administrative portals (`AMU-AMiT-Portal`, `AMU-CDE-Portal`), cloud/intranet Knowledge Management Systems, and digital learning transformation initiatives.
+- 👀 **Interests:** Full-Stack Web Development, Networking & Cybersecurity, Digital Identity Frameworks, E-Learning Infrastructure (Moodle & SMiS integration), and Knowledge Management Systems.
+- 🌱 **Currently Working On:** Institutional academic & administrative portals (`AMU-AMiT-Portal`, `AMU-CDE-Portal`), Progressive Web Apps (PWAs), and digital learning transformation initiatives.
 - 💞️ **Looking to Collaborate On:** Open-source educational platforms, cybersecurity awareness & digital identity research, Laravel/PHP enterprise web apps, and EdTech tools.
 
 ---
@@ -21,9 +20,9 @@ I bridge academic research, digital education systems, and full-stack software e
 | Domain | Technologies & Focus |
 | :--- | :--- |
 | **Backend & Web** | PHP, Laravel, MySQL, REST APIs, Apache |
-| **Frontend** | HTML5, CSS3, Bootstrap 5, JavaScript |
-| **EdTech & Systems** | Moodle LMS, Student Information Systems (SIS), Knowledge Management Systems (KMS) |
-| **Research & Teaching** | Computer Security, Wireless & Mobile Computing, Operating Systems, Web Database Integration |
+| **Frontend & PWA** | HTML5, CSS3, Bootstrap 5, JavaScript, Vite, Service Workers |
+| **EdTech & Systems** | Moodle LMS, Student Information Systems (SMiS), Knowledge Management Systems (KMS) |
+| **Research & Teaching** | Networking & Cybersecurity, Wireless & Mobile Computing, Operating Systems, Web Databases |
 
 ---
 
@@ -36,12 +35,13 @@ I bridge academic research, digital education systems, and full-stack software e
 ---
 
 ### 📫 How to Reach Me & Academic Profiles
+- 🌐 **Portfolio:** [basha-portfolio1.wasmer.app](https://basha-portfolio1.wasmer.app/)
 - 📧 **Email:** `basha.kesim@amu.edu.et`
-- 🌐 **Company:** [bayradigix.com](https://bayradigix.com/)
+- 🏫 **Institution:** [Arba Minch University](https://www.amu.edu.et/) | [Faculty Profile](https://amu.edu.et/en/amit-staff/basha-kesim-abdurhaman)
+- 💼 **LinkedIn:** [basha-kasim-](https://www.linkedin.com/in/basha-kasim-/)
 - 🆔 **ORCID:** [0009-0005-7897-2656](https://orcid.org/0009-0005-7897-2656/)
 - 🎓 **Google Scholar:** [Basha Kesim](https://scholar.google.com/citations?user=u0svPSEAAAAJ&hl=en)
 - 🔬 **ResearchGate:** [Basha Kesim Abdurhaman](https://www.researchgate.net/profile/Basha-Abdurhaman)
-- 🏫 **Faculty Profile:** [Arba Minch University Staff Directory](https://amu.edu.et/en/amit-staff/basha-kesim-abdurhaman)
 
 ---
 
